@@ -1,6 +1,6 @@
 # Student Management System
 
-A Java Web Application (Servlets + JDBC + MySQL) for managing student records with user authentication and full CRUD operations.
+A Jakarta EE 10 Java Web Application (Servlets + JDBC + MySQL) for managing student records with user authentication and full CRUD operations.
 
 ## Live Demo
 - **Public URL:** https://student-web-app-production-124a898b.up.railway.app/
